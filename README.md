@@ -1,19 +1,8 @@
-# OSL
-Knowledge Base by the HSHL Open Source Lab (OSL)
+# Hochschule Hamm-Lippstadt — Open Source Lab (OSL)
 
-## How to use the documentation locally
+Welcome to the official Open Source Lab repository at HSHL. This space provides standardized templates, guidelines, and tutorials to help students publish, document, and collaborate on open-source engineering and software projects.
 
-GitHub automatically rebuilds the page on every commit to the main branch.
-For iterating on a page, it is helpful to build the site locally on your machine. 
-
-### Installation
-
-`pip install mkdocs-material`
-
-### Usage
-
-Navigate to the root directory (OSL) and run one of the following commands in your terminal:
-
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+## Getting Started
+* **[Project README Template](templates/README-template.md):** Copy this template into any new repository to document your project clearly.
+* **[Step-by-Step Markdown Guide](docs/markdown-guide.md):** Learn how to format headings, code blocks, links, and circuit diagrams on GitHub.
+* **[Contribution Guidelines](templates/CONTRIBUTING.md):** Standard workflow for contributing to OSL projects.
